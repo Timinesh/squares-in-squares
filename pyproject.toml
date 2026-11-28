@@ -1,0 +1,20 @@
+[project]
+name = "squares-in-squares"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Timinesh" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+squares-in-squares = "squares_in_squares:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
